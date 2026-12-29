@@ -4,15 +4,15 @@
 
 ### <img src="./assets/git.svg" width="26" alt="" align="absmiddle"> [Git 教学模拟器](https://github.com/lizy0627/GitTeachingSimulator) · 画出分支
 
-在模拟仓库里敲下 `git add`，看哪些改动进了暂存区。再合并分支，看看提交图上的两条线在哪里交汇。
+在模拟仓库里用 `git add` 暂存文件，看看哪些改动进了暂存区。再合并分支，看提交图上的两条线在哪里交汇。
 
-### <img src="./assets/forge.svg" width="26" alt="" align="absmiddle"> [ForgePilot](https://github.com/lizy0627/ForgePilot) · AI 动手，你把关
+### <img src="./assets/forge.svg" width="26" alt="" align="absmiddle"> [ForgePilot](https://github.com/lizy0627/ForgePilot) · AI 写，你审
 
 你先看计划，点头后 AI 才在独立的 Git 工作树里改 C++ 代码、跑测试。看过差异，再决定是否采纳。
 
 ### <img src="./assets/shelf.svg" width="26" alt="" align="absmiddle"> 还有四个小抽屉
 
-[C++ 服务器](https://github.com/lizy0627/cpp-webserver)&ensp;[Qt 播放器](https://github.com/lizy0627/QtMediaPlayer)&ensp;[AgentOS](https://github.com/lizy0627/Agent_Project)&ensp;[2048](https://github.com/lizy0627/Game2048)
+[C++ 服务器](https://github.com/lizy0627/cpp-webserver)&ensp;[Qt 影音](https://github.com/lizy0627/QtMediaPlayer)&ensp;[AgentOS](https://github.com/lizy0627/Agent_Project)&ensp;[2048](https://github.com/lizy0627/Game2048)
 
 <details>
 <summary><img src="./assets/bear.svg" width="24" alt="" align="absmiddle"> <b>彩蛋 · 小白熊丢了一个分号</b></summary>
