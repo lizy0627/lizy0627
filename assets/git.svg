@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 32 32" shape-rendering="crispEdges" role="img"><title>分支与提交</title>
+<path fill="#1f1d39" d="M7 1h18v30h-18zM1 7h30v18h-30zM4 4h24v24h-24z"/>
+<path fill="#2c7e8a" d="M7 3h18v26h-18zM3 7h26v18h-26zM5 5h22v22h-22z"/>
+<path fill="#53cbb9" d="M7 3h18v23h-18zM3 7h26v15h-26zM5 5h22v19h-22z"/>
+<path fill="#a4ffda" d="M7 3h18v2h-18zM5 5h3v2h-3zM3 7h2v12h-2z"/>
+<path fill="#252141" d="M9 7h3v17h-3zM12 16h7v3h-7zM18 14h3v4h-3zM20 11h3v5h-3z"/>
+<path fill="#252141" d="M9 4h4v8h-4zM7 6h8v4h-8zM8 5h6v6h-6z"/>
+<rect fill="#ffebaf" x="9" y="6" width="4" height="4"/>
+<path fill="#252141" d="M9 18h4v8h-4zM7 20h8v4h-8zM8 19h6v6h-6z"/>
+<rect fill="#ffebaf" x="9" y="20" width="4" height="4"/>
+<path fill="#252141" d="M20 6h4v8h-4zM18 8h8v4h-8zM19 7h6v6h-6z"/>
+<rect fill="#ffebaf" x="20" y="8" width="4" height="4"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 32 32" shape-rendering="crispEdges" role="img"><title>项目抽屉</title>
+<path fill="#1f1d39" d="M7 1h18v30h-18zM1 7h30v18h-30zM4 4h24v24h-24z"/>
+<path fill="#5d4b99" d="M7 3h18v26h-18zM3 7h26v18h-26zM5 5h22v22h-22z"/>
+<path fill="#9485e3" d="M7 3h18v23h-18zM3 7h26v15h-26zM5 5h22v19h-22z"/>
+<path fill="#e6c3ff" d="M7 3h18v2h-18zM5 5h3v2h-3zM3 7h2v12h-2z"/>
+<path fill="#252141" d="M5 8h10v13h-10zM14 10h12v11h-12zM7 21h17v2h-17z"/>
+<path fill="#ffc76c" d="M7 10h6v3h-6zM7 12h17v3h-17z"/>
+<path fill="#fff0b2" d="M9 13h13v3h-13z"/>
+<path fill="#252141" d="M8 14h18v10h-18zM6 16h22v6h-22zM7 15h20v8h-20z"/>
+<path fill="#ffab62" d="M8 16h18v4h-18zM8 20h16v2h-16z"/>
+<rect fill="#fff2a9" x="8" y="16" width="17" height="2"/>
+</svg>
