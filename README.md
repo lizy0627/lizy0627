@@ -1,4 +1,7 @@
-![你好，我是 lizy0627。欢迎来到小白熊的代码工坊！](./assets/studio.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/lizy0627/lizy0627/main/assets/studio.svg#still">
+  <img src="./assets/studio.svg" alt="你好，我是 lizy0627。欢迎来到小白熊的代码工坊！">
+</picture>
 
 我用 **C++ 和 Qt** 写桌面应用，也用 **Python** 和 **TypeScript** 做开发工具。
 
